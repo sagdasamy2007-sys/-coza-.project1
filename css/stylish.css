@@ -1,0 +1,309 @@
+ .nav-link {
+    display: block;
+    padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
+    font-size: var(--bs-nav-link-font-size);
+    font-weight: var(--bs-nav-link-font-weight);
+    color: var(--bs-nav-link-color);
+    text-decoration: none;
+    background: 0 0;
+    border: 5 solid black ;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out;
+}
+body{
+    overflow-x: hidden;
+}
+.dropdown-item {
+    display: block;
+    width: 100%;
+    padding: var(--bs-dropdown-item-padding-y) var(--bs-dropdown-item-padding-x);
+    clear: both;
+    font-weight: 400;
+    color: var(--bs-dropdown-link-color);
+    text-align: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+    background-color: transparent;
+    border: 0;
+    border-radius: var(--bs-dropdown-item-border-radius, 0);
+}
+.dropdown-item:hover{
+ background-color: pink;
+}
+.navbar-brand img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+ .navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    transition: 0.5s;
+    color: black;
+    font-style: italic;
+    font-size: 20px;
+
+}
+.navbar-nav .nav-link.active:hover{
+    color: rgb(196, 77, 77);
+    scale: 1.1;
+}
+.nav-link{
+    transition: 0.3s;
+}
+.nav-link:hover{
+    scale: 1.1;
+}
+.photo img{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.photo h4{
+    position: absolute;
+    bottom: 500px;
+    left: 80px;
+}
+.photo h5{
+    border-right: 2px solid rgb(196, 77, 77);
+    position: absolute;
+    bottom:400px ;
+    left:80px ;
+    animation: 8s text infinite steps(42,end);
+    white-space: nowrap;
+    overflow: hidden;
+}
+@keyframes text{
+ 0%{
+   width:42ch ;
+ }
+ 25%{
+    width: 22ch;
+ }
+ 50%{
+    width:0 ;
+ }
+ 75%{
+    width: 22ch;
+ }
+ 100%{
+    width: 42ch;
+ }
+}
+.photo p{
+    position: absolute;
+    bottom: 300px;
+}
+.container.row.col-2{
+    padding: 50px;
+}
+ .card-img-top{
+width: 100%;
+height: 200px;
+  position: relative;
+
+ }
+ .hide{
+ position: absolute;
+ top: 0;
+ bottom: 100px;
+ }
+ .textbest{
+    translate:-4px -295px ;
+ }
+ .card{
+    height:350px ;
+ }
+ .add{
+    margin: 20px;
+    padding: 10px;
+    transition: 0.3s;
+     
+ }
+ .line{
+    width: 200px;
+    height: 2px;
+    color: rgb(124, 39, 39);
+    background-color: black;
+ }
+  .add:hover{
+    border: 2px rgb(252, 249, 249) dotted;
+    color:white;
+    scale: 1.1;
+    background-color:black;
+
+ }
+ .card-img-container{
+    position: relative;
+    overflow: hidden;
+ }
+ .hover-img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: 0.5s ease;
+    cursor: pointer;
+
+ }
+ .main-img{
+    transition: 0.5s ease;
+ }
+.card:hover .hover-img{
+    opacity: 1;
+}
+.card:hover .main-img{
+    opacity: 0;
+}
+.container .perfume{
+    background-color: rgb(8, 8, 7);
+}
+video {
+  height: 100vh;
+   translate: 300px;
+}
+
+  img, svg {
+    vertical-align: middle;
+    height: 50vh;
+    width: 500px;
+}
+.h1, h1 {
+    font-size: calc(1.375rem + 1.5vw);
+    margin-top: 40px;
+    text-shadow: 0 0 10px black;
+    margin-left: 5px;
+}
+  .h5, h5 {
+    font-size: 1.25rem;
+    padding-top: 30px;
+}
+ 
+.container .col-6 .row .paste{
+    position: relative;
+}
+.paste{
+    position: absolute;
+
+}
+ 
+.transpar{
+    position:relative;
+    width: 20%;
+    height: 40%;
+    top: 90px;
+    left: 210px;
+}
+.transpar a{
+ color: rgb(223, 20, 20);
+ text-shadow:0 0 10px rgb(213, 208, 208);
+ border: 3px solid black;
+ padding-bottom: 7px;
+padding-top: 7px;
+padding-inline: 6px;
+transition: 0.5s;
+text-decoration: none;
+}
+.transpar a:hover{
+    background-color: white;
+    border: double;
+    scale: 1.l;
+
+}
+ .h3, h3 {
+    font-size: calc(1.3rem + .6vw);
+    text-shadow: 1px 1px 10px rgb(37, 5, 5);
+    padding-top: 80px;
+    padding-left: 15px;
+    margin-left: 20px;
+}
+.container-fluid .row .col-6 p{
+    padding-left: 30px;
+    padding-block: 20px;
+}
+.container-fluid .row .col-6 button{
+    margin-left: 30px;
+    padding: 5px;
+    border-radius: 10%;
+    transition: 0.3s;
+}
+.container-fluid .row .col-6 button:hover{
+    color: white;
+    background-color: black;
+    box-shadow: 0 0 30px black;
+    scale: 1.1;
+}
+.container-fluid .row .col-6 img{
+     box-shadow: 1px 0 30px black;
+    
+}
+.container .row .col-6 p{
+    padding-left: 30px;
+    padding-block: 20px;
+}
+.container .row .col-6 img{
+    box-shadow: 1px 0 30px black;
+}
+.container .row .col-6 button{
+    margin-left: 30px;
+    padding: 5px;
+    border-radius: 10%;
+    transition: 0.3s;
+}
+.container .row .col-6 button:hover{
+    color: white;
+    background-color: black;
+    box-shadow: 0 0 30px black;
+    scale: 1.1;
+}
+
+.ll{
+    height: 100px;
+}
+.moving-arrow{
+    transition: 0.3s ease;
+    display: inline-block;
+    margin-left: 5px;
+}
+.view:hover .moving-arrow{
+    translate: 5px;
+    font-size: 22px;
+}
+ .col-4 img, svg {
+    vertical-align: middle;
+    height: 50vh;
+    width: 300px;
+}
+.mail .email{
+    border: none;
+    width: 280px;
+    border-bottom: solid 2px gray;
+}
+.mail .email:focus{
+  outline: none;
+}
+    
+
+.cad{
+    translate: 270px -24px;
+}
+.line{
+    width: 300px;height: 2px;
+    background-color: gray;
+}
+.icons{
+    width: 40%;
+}
+.icons {
+
+    display: flex; 
+    justify-content: space-around;
+    font-size: 25px;
+}
+.icons .icon{
+    transition: 0.5s ease;
+}
+.icons .icon:hover{
+    scale: 1.1;
+    text-shadow: 0 0 8px black;
+}
+  
